@@ -4,7 +4,7 @@
 
 🎃 El baterista calabaza busca compañeros fantasmales. En Pumpkin Jam puedes mezclar percusión cálida, bajos burbujeantes, campanas de caramelo y voces de medianoche. Elige los personajes de esta banda original, inicia el bucle y escucha cómo cuatro partes pequeñas transforman la melodía.
 
-**[Jugar ahora](https://halloween-sprunki.crazy3d.org/)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-sprunki)
+**[Jugar ahora](https://crazy3d.org/halloween-sprunki)** · [Ver los 12 juegos de Halloween](https://github.com/AshinTop/halloween-games) · [⭐ Dar una estrella en GitHub](https://github.com/AshinTop/halloween-sprunki)
 
 El README está disponible en cinco idiomas. La **interfaz del juego solo ofrece inglés y chino simplificado**.
 
@@ -91,6 +91,8 @@ npm test
 
 Las pruebas comprueban enlaces, conjuntos, eventos musicales, Echo y el programador de audio real con relojes simulados, incluidos bloqueos largos y cancelaciones. No miden la latencia de un dispositivo físico ni sustituyen una escucha humana.
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-sprunki). Para incrustar el juego, utiliza la URL directa `https://halloween-sprunki.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
   title="Pumpkin Jam"
@@ -104,10 +106,10 @@ Consulta [EMBEDDING.md](EMBEDDING.md) para tamaño, almacenamiento, foco y permi
 
 ## Más pequeñas aventuras de Halloween
 
-- **[Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-rhythm-parade) — Interpreta tres canciones originales en cuatro carriles.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-love-game) — Ayuda a dos fantasmas a compartir puertas, caminos y una linterna.
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
+- **[Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade)** · [Código](https://github.com/AshinTop/halloween-rhythm-parade) — Interpreta tres canciones originales en cuatro carriles.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Código](https://github.com/AshinTop/halloween-3d) — Enciende un jardín de calabazas con lógica Lights Out y vínculos de almas.
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [Código](https://github.com/AshinTop/halloween-love-game) — Ayuda a dos fantasmas a compartir puertas, caminos y una linterna.
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [Código](https://github.com/AshinTop/halloween-tripeaks) — Encadena cartas de valores consecutivos en ocho rescates.
 
 ## Créditos y apoyo
 

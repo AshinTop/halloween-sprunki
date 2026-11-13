@@ -4,7 +4,7 @@
 
 🎃 かぼちゃのドラマーに、おばけの仲間を紹介しましょう。あたたかなドラム、泡のようなベース、お菓子のベル、月夜のハーモニー。Pumpkin Jam では4つのパートを組み合わせ、自分だけの小さなハロウィンバンドを作れます。
 
-**[ブラウザーで遊ぶ](https://halloween-sprunki.crazy3d.org/)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-sprunki)
+**[ブラウザーで遊ぶ](https://crazy3d.org/halloween-sprunki)** · [全12作のハロウィンゲームを見る](https://github.com/AshinTop/halloween-games) · [⭐ GitHub で Star を付ける](https://github.com/AshinTop/halloween-sprunki)
 
 README は5言語に対応しています。**ゲーム内の表示は現在、英語と簡体字中国語のみ**で、文書の翻訳は画面の言語を変更しません。
 
@@ -91,6 +91,8 @@ npm test
 
 編成リンク、秘密の組み合わせ、音楽イベント、Echo、模擬時計を使った実際の音声スケジューラーを確認します。長い停止やキャンセルも対象ですが、実機の音声遅延の計測や、人による試聴の代わりではありません。
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-sprunki)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-sprunki.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
   title="Pumpkin Jam"
@@ -104,10 +106,10 @@ npm test
 
 ## ほかのハロウィンゲームもどうぞ
 
-- **[Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-rhythm-parade) — 4レーンで3曲のオリジナル音楽を演奏。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-love-game) — 2匹のおばけが扉、通路、ランタンを分け合う協力パズル。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
+- **[Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade)** · [ソース](https://github.com/AshinTop/halloween-rhythm-parade) — 4レーンで3曲のオリジナル音楽を演奏。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [ソース](https://github.com/AshinTop/halloween-3d) — Lights Out と魂のペアのルールで、かぼちゃの庭を点灯。
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [ソース](https://github.com/AshinTop/halloween-love-game) — 2匹のおばけが扉、通路、ランタンを分け合う協力パズル。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [ソース](https://github.com/AshinTop/halloween-tripeaks) — 隣り合う数字のカードをつなぎ、8つの救出問題を解く。
 
 ## 制作と応援
 

@@ -4,7 +4,7 @@
 
 🎃 Give the pumpkin drummer a ghostly band. Pumpkin Jam is an original browser music maker with warm drums, bubbling bass, candy-bell melodies, and moonlit voices. Pick your performers, start the loop, and discover how four small parts change the whole night.
 
-**[Play online](https://halloween-sprunki.crazy3d.org/)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-sprunki)
+**[Play online](https://crazy3d.org/halloween-sprunki)** · [Explore all 12 Halloween games](https://github.com/AshinTop/halloween-games) · [⭐ Star this repository](https://github.com/AshinTop/halloween-sprunki)
 
 README translations cover five languages. The **game interface currently supports English and Simplified Chinese only**.
 
@@ -91,6 +91,8 @@ npm test
 
 Checks cover mix links, ensemble rules, musical events, Echo sequences, and the actual audio scheduler with simulated clocks, including stalled tabs and cancellation. They do not measure physical-device audio latency or replace listening tests.
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-sprunki). For embedding, use the direct game URL `https://halloween-sprunki.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
   title="Pumpkin Jam"
@@ -104,10 +106,10 @@ See [EMBEDDING.md](EMBEDDING.md) for sizing, storage, input focus, and permissio
 
 ## More little Halloween adventures
 
-- **[Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-rhythm-parade) — Play three original songs in a four-lane rhythm game.
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-love-game) — Help two ghosts share doors, paths, and a lantern.
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [Source](https://github.com/AshinTop/halloween-tripeaks) — Build adjacent-rank card chains across eight rescue deals.
+- **[Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade)** · [Source](https://github.com/AshinTop/halloween-rhythm-parade) — Play three original songs in a four-lane rhythm game.
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [Source](https://github.com/AshinTop/halloween-3d) — Light a pumpkin garden with classic Lights Out logic and soul links.
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [Source](https://github.com/AshinTop/halloween-love-game) — Help two ghosts share doors, paths, and a lantern.
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [Source](https://github.com/AshinTop/halloween-tripeaks) — Build adjacent-rank card chains across eight rescue deals.
 
 ## Credits and support
 

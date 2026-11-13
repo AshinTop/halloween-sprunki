@@ -4,7 +4,7 @@
 
 🎃 给南瓜鼓手找几个幽灵队友吧。温暖鼓点、冒泡低音、糖果铃声和月光和声，会在 Pumpkin Jam 的小舞台上凑成一支原创乐队。选好角色、按下播放，再一层层换声音，听四个小声部怎样改变整个夜晚。
 
-**[立即试玩](https://halloween-sprunki.crazy3d.org/)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-sprunki)
+**[立即试玩](https://crazy3d.org/halloween-sprunki)** · [浏览全部 12 款万圣节游戏](https://github.com/AshinTop/halloween-games) · [⭐ 在 GitHub 点亮 Star](https://github.com/AshinTop/halloween-sprunki)
 
 README 提供五种语言版本。**游戏界面目前仅支持英语和简体中文**；文档翻译不代表新增了对应界面语言。
 
@@ -91,6 +91,8 @@ npm test
 
 检查覆盖编曲链接、隐藏组合、音乐事件、回声序列，以及用模拟时钟运行的实际音频调度器，包括后台长时间停顿和取消操作。这些检查不代表已测量实体设备音频延迟，也不能代替真人试听。
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-sprunki)。嵌入时使用游戏直连地址 `https://halloween-sprunki.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
   title="Pumpkin Jam"
@@ -104,10 +106,10 @@ npm test
 
 ## 继续逛逛万圣节小游戏集
 
-- **[Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-rhythm-parade) — 在四条音轨上演奏三首原创曲目。
-- **[Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
-- **[Haunted Hearts](https://halloween-love-game.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-love-game) — 帮助两只幽灵开门、让路，并分享一盏灯。
-- **[Trick-or-Treat TriPeaks](https://halloween-tripeaks.crazy3d.org/)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
+- **[Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade)** · [源码](https://github.com/AshinTop/halloween-rhythm-parade) — 在四条音轨上演奏三首原创曲目。
+- **[Ghost Lanterns 3D](https://crazy3d.org/halloween-3d)** · [源码](https://github.com/AshinTop/halloween-3d) — 用翻灯规则与灵魂连线点亮南瓜花园。
+- **[Haunted Hearts](https://crazy3d.org/halloween-love-game)** · [源码](https://github.com/AshinTop/halloween-love-game) — 帮助两只幽灵开门、让路，并分享一盏灯。
+- **[Trick-or-Treat TriPeaks](https://crazy3d.org/halloween-tripeaks)** · [源码](https://github.com/AshinTop/halloween-tripeaks) — 串连相邻点数纸牌，挑战八个营救牌局。
 
 ## 创作说明与支持
 
