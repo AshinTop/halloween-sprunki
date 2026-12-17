@@ -47,7 +47,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 編成、消音、音量、言語、発見した編成、Echo の記録は現在のブラウザーに保存します。ほかのブラウザーとは別の記録です。保存機能が使えなくても遊べます。
 
-この[編成リンクの例](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000)は、4人の担当と消音設定を復元します。Solo は含めません。受け取った人が Start を押すまで音は鳴らず、録音データのアップロードも行いません。
+この[編成リンクの例](https://crazy3d.org/embed/halloween-sprunki/#mix=v1-1010-0000)は、4人の担当と消音設定を復元します。Solo は含めません。受け取った人が Start を押すまで音は鳴らず、録音データのアップロードも行いません。
 
 ## 画面と紹介動画
 
@@ -55,7 +55,7 @@ README は5言語に対応しています。**ゲーム内の表示は現在、�
 
 実際のゲームを小さなブラウザー iframe で撮影した画面です。小窓の配置を示すもので、実機スマートフォンの検証ではありません。
 
-[動画プレーヤーと説明文](https://halloween-sprunki.crazy3d.org/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
+[動画プレーヤーと説明文](https://crazy3d.org/embed/halloween-sprunki/intro.html) · [MP4 をダウンロード](docs/media/intro.mp4)
 
 **24秒の無音紹介動画**は、実際のスクリーンショットと字幕を組み合わせています。連続プレイの録画や効果音の試聴ではなく、画面と遊び方の紹介です。
 
@@ -91,10 +91,10 @@ npm test
 
 編成リンク、秘密の組み合わせ、音楽イベント、Echo、模擬時計を使った実際の音声スケジューラーを確認します。長い停止やキャンセルも対象ですが、実機の音声遅延の計測や、人による試聴の代わりではありません。
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-sprunki)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-sprunki.crazy3d.org/?embed=1` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-sprunki)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-sprunki/?embed=1` を使用してください。
 
 ```html
-<iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-sprunki/?embed=1"
   title="Pumpkin Jam"
   style="display:block;width:100%;height:654px;border:0"
   allow="autoplay; fullscreen" allowfullscreen></iframe>
