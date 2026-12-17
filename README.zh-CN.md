@@ -47,7 +47,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 编曲、静音状态、音量、语言、已发现乐队和回声成绩保存在当前浏览器。不同浏览器分别记录；存储不可用时仍可玩。
 
-这个[编曲示例链接](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000)记录四个角色及各轨静音设置，不包含独奏状态。朋友打开后需自己按播放，才会听到组合。分享的是配置，没有上传录音，也不会自动播放声音。
+这个[编曲示例链接](https://crazy3d.org/embed/halloween-sprunki/#mix=v1-1010-0000)记录四个角色及各轨静音设置，不包含独奏状态。朋友打开后需自己按播放，才会听到组合。分享的是配置，没有上传录音，也不会自动播放声音。
 
 ## 实机界面截图与视频介绍
 
@@ -55,7 +55,7 @@ README 提供五种语言版本。**游戏界面目前仅支持英语和简体�
 
 实际游戏在紧凑浏览器 iframe 中的截图，用于展示小窗口布局，不代表实体手机测试。
 
-[打开视频播放器与文字介绍](https://halloween-sprunki.crazy3d.org/intro.html) · [下载 MP4](docs/media/intro.mp4)
+[打开视频播放器与文字介绍](https://crazy3d.org/embed/halloween-sprunki/intro.html) · [下载 MP4](docs/media/intro.mp4)
 
 **24 秒无声介绍视频**由真实游戏截图与字幕编排而成，用于介绍画面与玩法，并非连续操作录像或音效演示。
 
@@ -91,10 +91,10 @@ npm test
 
 检查覆盖编曲链接、隐藏组合、音乐事件、回声序列，以及用模拟时钟运行的实际音频调度器，包括后台长时间停顿和取消操作。这些检查不代表已测量实体设备音频延迟，也不能代替真人试听。
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-sprunki)。嵌入时使用游戏直连地址 `https://halloween-sprunki.crazy3d.org/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-sprunki)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-sprunki/?embed=1`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-sprunki/?embed=1"
   title="Pumpkin Jam"
   style="display:block;width:100%;height:654px;border:0"
   allow="autoplay; fullscreen" allowfullscreen></iframe>

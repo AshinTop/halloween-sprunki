@@ -47,7 +47,7 @@ Begin with beat and bass, then add melody and voice one at a time. Use Solo to h
 
 Arrangements, mute settings, volume, language, discoveries, and Echo achievements are stored locally. Another browser has separate records. Storage being unavailable does not stop play.
 
-An [example mix link](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) restores four performer choices and mute states. Solo is not included. The recipient presses Start to listen; a link neither uploads a recording nor starts sound automatically.
+An [example mix link](https://crazy3d.org/embed/halloween-sprunki/#mix=v1-1010-0000) restores four performer choices and mute states. Solo is not included. The recipient presses Start to listen; a link neither uploads a recording nor starts sound automatically.
 
 ## Screenshots and video
 
@@ -55,7 +55,7 @@ An [example mix link](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) r
 
 Actual game screenshot from a compact browser iframe; this demonstrates the small-window layout, not a physical-phone test.
 
-[Video player and transcript](https://halloween-sprunki.crazy3d.org/intro.html) · [Download the MP4](docs/media/intro.mp4)
+[Video player and transcript](https://crazy3d.org/embed/halloween-sprunki/intro.html) · [Download the MP4](docs/media/intro.mp4)
 
 The **24-second silent introduction** combines actual screenshots and captions. It is a visual tour, not continuous gameplay footage or an audio demonstration.
 
@@ -91,10 +91,10 @@ npm test
 
 Checks cover mix links, ensemble rules, musical events, Echo sequences, and the actual audio scheduler with simulated clocks, including stalled tabs and cancellation. They do not measure physical-device audio latency or replace listening tests.
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-sprunki). For embedding, use the direct game URL `https://halloween-sprunki.crazy3d.org/?embed=1`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-sprunki). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-sprunki/?embed=1`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-sprunki/?embed=1"
   title="Pumpkin Jam"
   style="display:block;width:100%;height:654px;border:0"
   allow="autoplay; fullscreen" allowfullscreen></iframe>

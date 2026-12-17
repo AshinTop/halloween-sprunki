@@ -47,7 +47,7 @@ Comece com ritmo e baixo; depois acrescente melodia e voz separadamente. Use Sol
 
 Arranjo, faixas silenciadas, volume, idioma, descobertas e conquistas do Echo ficam no navegador atual. Outro navegador terá registros separados. O jogo continua funcionando quando o armazenamento está indisponível.
 
-Este [exemplo de link](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) restaura os quatro personagens e as opções de mute, mas não o Solo. Quem recebe precisa apertar Start. Compartilhar não envia uma gravação nem inicia o som automaticamente.
+Este [exemplo de link](https://crazy3d.org/embed/halloween-sprunki/#mix=v1-1010-0000) restaura os quatro personagens e as opções de mute, mas não o Solo. Quem recebe precisa apertar Start. Compartilhar não envia uma gravação nem inicia o som automaticamente.
 
 ## Capturas de tela e vídeo de apresentação
 
@@ -55,7 +55,7 @@ Este [exemplo de link](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) 
 
 Captura real em um iframe compacto. Ela mostra o layout em uma janela pequena, não um teste em celular físico.
 
-[Player de vídeo e transcrição](https://halloween-sprunki.crazy3d.org/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
+[Player de vídeo e transcrição](https://crazy3d.org/embed/halloween-sprunki/intro.html) · [Baixar o MP4](docs/media/intro.mp4)
 
 A **apresentação de 24 segundos, sem áudio**, combina capturas reais e legendas. É um passeio visual, não uma partida gravada continuamente nem uma demonstração sonora.
 
@@ -91,10 +91,10 @@ npm test
 
 Os testes cobrem links, conjuntos, eventos musicais, Echo e o agendador de áudio real com relógios simulados, inclusive pausas longas e cancelamentos. Eles não medem latência de aparelhos físicos nem substituem a avaliação pelo ouvido.
 
-Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-sprunki). Para incorporar o jogo, use o endereço direto `https://halloween-sprunki.crazy3d.org/?embed=1`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-sprunki). Para incorporar o jogo, use o endereço direto `https://crazy3d.org/embed/halloween-sprunki/?embed=1`, não a página da Crazy3D.
 
 ```html
-<iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-sprunki/?embed=1"
   title="Pumpkin Jam"
   style="display:block;width:100%;height:654px;border:0"
   allow="autoplay; fullscreen" allowfullscreen></iframe>

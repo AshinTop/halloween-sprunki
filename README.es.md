@@ -47,7 +47,7 @@ Empieza con ritmo y bajo; añade después melodía y voz de una en una. Escucha 
 
 La mezcla, los silencios, el volumen, el idioma, los descubrimientos y los logros de Echo se guardan en el navegador. Otro navegador tendrá registros independientes. El juego sigue funcionando si no hay almacenamiento disponible.
 
-Un [enlace de ejemplo](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) recupera los cuatro personajes y sus silencios, pero no el modo Solo. Quien lo recibe pulsa Start para escucharlo. El enlace no sube una grabación ni reproduce sonido automáticamente.
+Un [enlace de ejemplo](https://crazy3d.org/embed/halloween-sprunki/#mix=v1-1010-0000) recupera los cuatro personajes y sus silencios, pero no el modo Solo. Quien lo recibe pulsa Start para escucharlo. El enlace no sube una grabación ni reproduce sonido automáticamente.
 
 ## Capturas y presentación en vídeo
 
@@ -55,7 +55,7 @@ Un [enlace de ejemplo](https://halloween-sprunki.crazy3d.org/#mix=v1-1010-0000) 
 
 Captura real dentro de un iframe compacto. Muestra la distribución en una ventana pequeña, no una prueba en un teléfono físico.
 
-[Reproductor y transcripción](https://halloween-sprunki.crazy3d.org/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
+[Reproductor y transcripción](https://crazy3d.org/embed/halloween-sprunki/intro.html) · [Descargar el MP4](docs/media/intro.mp4)
 
 La **presentación de 24 segundos, sin sonido**, combina capturas reales y rótulos. Es un recorrido visual, no una partida grabada de forma continua ni una muestra de audio.
 
@@ -91,10 +91,10 @@ npm test
 
 Las pruebas comprueban enlaces, conjuntos, eventos musicales, Echo y el programador de audio real con relojes simulados, incluidos bloqueos largos y cancelaciones. No miden la latencia de un dispositivo físico ni sustituyen una escucha humana.
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-sprunki). Para incrustar el juego, utiliza la URL directa `https://halloween-sprunki.crazy3d.org/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-sprunki). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-sprunki/?embed=1`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-sprunki.crazy3d.org/?embed=1"
+<iframe src="https://crazy3d.org/embed/halloween-sprunki/?embed=1"
   title="Pumpkin Jam"
   style="display:block;width:100%;height:654px;border:0"
   allow="autoplay; fullscreen" allowfullscreen></iframe>
